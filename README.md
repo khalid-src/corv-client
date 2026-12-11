@@ -11,7 +11,7 @@
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE)
 [![Go](https://img.shields.io/github/go-mod/go-version/khalid-src/corv-client)](go.mod)
 
-[Latest release: Corv v1.1.1](docs/releases/v1.1.1.md) |
+[Latest release: Corv v1.1.2](docs/releases/v1.1.2.md) |
 [Complete changelog](CHANGELOG.md)
 
 AI agents don't use SSH the way humans do. Raw SSH requires the calling workflow
@@ -448,8 +448,8 @@ go test ./...
 ```
 
 The Makefile also provides `make build` and `make build-all` on systems with
-`make`. Corv targets Go 1.26.11; CI and
-release builds use the version pinned in `go.mod` on Linux, macOS, and Windows.
+`make`. Corv requires Go 1.26.12 or later. CI and release builds use the latest
+Go 1.26 patch release, so published binaries carry current Go security fixes.
 
 ## License
 
