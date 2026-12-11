@@ -4,7 +4,7 @@
   <img src="assets/logo.png" alt="Corv" width="520">
 </p>
 
-**The SSH execution layer for AI agents and humans.** Connect by name, run commands over warm authenticated connections, and get structured, bounded output with at-most-once safety for retried operations.
+**The SSH execution layer for AI agents and humans.** A foundation for AI that manages infrastructure natively. Like MCP but for infrastructure
 
 [![CI](https://github.com/khalid-src/corv-client/actions/workflows/ci.yml/badge.svg)](https://github.com/khalid-src/corv-client/actions/workflows/ci.yml)
 [![Release](https://img.shields.io/github/v/release/khalid-src/corv-client)](https://github.com/khalid-src/corv-client/releases)
