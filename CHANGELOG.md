@@ -3,6 +3,24 @@
 All notable changes to Corv are documented here. Corv uses one changelog entry
 per release tag.
 
+## v1.1.2 - 2026-12-11
+
+This security maintenance release rebuilds Corv on current Go security fixes
+without changing commands or saved connection, vault, or run-log formats.
+
+### Security
+
+- Release and CI builds use the latest Go 1.26 patch release (Go 1.26.12 at
+  release time) instead of a fixed patch version, so new Go security fixes no
+  longer require a manual bump; `go.mod` requires Go 1.26.12 or later.
+- Upgraded `golang.org/x/crypto` to 0.59.0, `golang.org/x/sys` to 0.50.0,
+  `golang.org/x/term` to 0.48.0, and `golang.org/x/text` to 0.44.0.
+
+### Added
+
+- `skills.sh.json`, so `npx skills add khalid-src/corv-client` discovers the
+  `corv-ssh` agent skill.
+
 ## v1.1.1 - 2026-09-16
 
 This patch release improves recovery and diagnostics for detached agent work
