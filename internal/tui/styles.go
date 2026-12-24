@@ -71,9 +71,12 @@ func (m model) chrome(body, hints string) string {
 	return lipgloss.JoinVertical(lipgloss.Left, header, body, bottom)
 }
 
+// tagline is the product line shown in the title bar, home header and info view.
+const tagline = "The execution layer for agentic infrastructure"
+
 func (m model) titleBar() string {
 	left := appBar.Render("Corv")
-	right := appBarDim.Render(" The SSH execution layer for AI agents and humans ")
+	right := appBarDim.Render(" " + tagline + " ")
 	gap := ""
 	if m.width > 0 {
 		used := lipgloss.Width(left) + lipgloss.Width(right)

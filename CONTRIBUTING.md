@@ -5,12 +5,13 @@ propose changes.
 
 ## Scope
 
-Corv is an SSH **client** for AI agents and humans. It connects by name, reuses
-warm authenticated connections, keeps secrets in a local encrypted vault, and
-returns structured output. It is deliberately not a platform: no policy engine,
-no denylists, no cloud service, no server-side component. Changes that keep the
-client small, correct, and portable are welcome; feature requests that turn it
-into a platform are generally out of scope.
+Corv is the execution layer for agentic infrastructure, built as an SSH
+**client**. It connects by name, reuses warm authenticated connections, keeps
+secrets in a local encrypted vault, and returns structured output. It is
+deliberately not a platform: no policy engine, no denylists, no cloud service,
+no server-side component. Changes that keep the client small, correct, and
+portable are welcome; feature requests that turn it into a platform are
+generally out of scope.
 
 ## Development
 

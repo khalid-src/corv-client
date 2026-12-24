@@ -15,7 +15,7 @@ import (
 	"github.com/khalid-src/corv-client/internal/version"
 )
 
-const usage = `corv - the SSH client for AI agents and humans
+const usage = `corv - the execution layer for agentic infrastructure
 
 Usage:
   corv                     open the interactive UI (TUI)

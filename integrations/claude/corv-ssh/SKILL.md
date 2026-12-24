@@ -1,12 +1,13 @@
 ---
 name: corv-ssh
-description: Run commands on any machine reachable over SSH through the `corv` CLI, the execution layer for AI agents. No tmux, no credentials in the chat. Use when the user asks to run, check, deploy, restart, or inspect something on a named server, host or VM, or mentions SSH or remote execution.
+description: Run commands on any machine reachable over SSH through the `corv` CLI, the execution layer for agentic infrastructure. No tmux, no credentials in the chat. Use when the user asks to run, check, deploy, restart, or inspect something on a named server, host or VM, or mentions SSH or remote execution.
 ---
 
 # Running remote commands with Corv
 
-Corv is a local SSH client for running commands on remote machines. Machines are
-saved by name; run commands by name and never handle credentials directly.
+Corv is the execution layer for agentic infrastructure: a local SSH client for
+running commands on remote machines. Machines are saved by name; run commands
+by name and never handle credentials directly.
 
 ## Why Corv / when to use it
 
