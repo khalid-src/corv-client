@@ -23,6 +23,9 @@ commands or saved connection, vault, or run-log formats.
   terminal UI (one shared constant for the title bar, home screen, and info
   view), `corv --help`, the README, CONTRIBUTING, the architecture notes, and
   the agent integrations.
+- Brand colour changed from violet to electric mint (`#19E3B1`) in the terminal
+  UI and the interactive session banner; keyboard hints keep a near-white
+  colour so they stay readable. The README uses the new banner image.
 
 ### Added
 
