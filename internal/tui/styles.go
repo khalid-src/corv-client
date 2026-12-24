@@ -3,14 +3,15 @@ package tui
 import "github.com/charmbracelet/lipgloss"
 
 var (
-	colAccent   = lipgloss.Color("99")  // violet (Corv brand)
-	colOnAccent = lipgloss.Color("231") // near-white
+	colAccent   = lipgloss.Color("#19E3B1") // electric mint (Corv brand)
+	colOnAccent = lipgloss.Color("#04140F") // near-black text on the mint accent
+	colText     = lipgloss.Color("231")     // near-white text on the terminal background
 	colSubtle   = lipgloss.Color("245")
 	colDim      = lipgloss.Color("240")
 	colGood     = lipgloss.Color("42")
 	colBad      = lipgloss.Color("203")
-	colLegend   = lipgloss.Color("147") // lavender, for box title legends
-	colBorder   = lipgloss.Color("60")  // muted slate-violet box borders
+	colLegend   = lipgloss.Color("#8DF3D8") // light mint, for box title legends
+	colBorder   = lipgloss.Color("#2C4A43") // muted dark-teal box borders
 )
 
 var (
@@ -34,7 +35,7 @@ var (
 	labelStyle = lipgloss.NewStyle().Foreground(colSubtle)
 	focusLabel = lipgloss.NewStyle().Foreground(colAccent).Bold(true)
 
-	hintKey  = lipgloss.NewStyle().Foreground(colOnAccent).Bold(true)
+	hintKey  = lipgloss.NewStyle().Foreground(colText).Bold(true)
 	hintDesc = lipgloss.NewStyle().Foreground(colSubtle)
 
 	panelStyle = lipgloss.NewStyle().
@@ -92,7 +93,7 @@ func (m model) statusLine() string {
 	case m.err != "":
 		return badStyle.Render(m.err)
 	case m.notice != "":
-		// Connection/return notices in the brand violet so they read as Corv.
+		// Connection/return notices in the brand accent so they read as Corv.
 		return accentBold.Render("● " + m.notice)
 	case m.message != "":
 		return goodStyle.Render(m.message)
