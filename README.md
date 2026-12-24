@@ -1,7 +1,7 @@
 # Corv
 
 <p align="center">
-  <img src="assets/logo.png" alt="Corv" width="520">
+  <img src="assets/corv-banner.jpg" alt="Corv - the execution layer for agentic infrastructure" width="720">
 </p>
 
 **The execution layer for agentic infrastructure.**
