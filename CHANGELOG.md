@@ -3,10 +3,11 @@
 All notable changes to Corv are documented here. Corv uses one changelog entry
 per release tag.
 
-## v1.1.2 - 2026-12-11
+## v1.1.2 - 2026-12-24
 
-This security maintenance release rebuilds Corv on current Go security fixes
-without changing commands or saved connection, vault, or run-log formats.
+This release rebuilds Corv on current Go security fixes and introduces the
+product line "The execution layer for agentic infrastructure", without changing
+commands or saved connection, vault, or run-log formats.
 
 ### Security
 
@@ -15,6 +16,16 @@ without changing commands or saved connection, vault, or run-log formats.
   longer require a manual bump; `go.mod` requires Go 1.26.12 or later.
 - Upgraded `golang.org/x/crypto` to 0.59.0, `golang.org/x/sys` to 0.50.0,
   `golang.org/x/term` to 0.48.0, and `golang.org/x/text` to 0.44.0.
+
+### Changed
+
+- New product line, "The execution layer for agentic infrastructure", in the
+  terminal UI (one shared constant for the title bar, home screen, and info
+  view), `corv --help`, the README, CONTRIBUTING, the architecture notes, and
+  the agent integrations.
+- Brand colour changed from violet to electric mint (`#19E3B1`) in the terminal
+  UI and the interactive session banner; keyboard hints keep a near-white
+  colour so they stay readable. The README uses the new banner image.
 
 ### Added
 

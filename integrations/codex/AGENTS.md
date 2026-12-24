@@ -1,8 +1,8 @@
 # Corv - remote commands over SSH
 
-This project uses Corv, a local SSH client, to run commands on remote
-machines. Machines are saved by name; run commands by name and never handle
-credentials directly.
+This project uses Corv, the execution layer for agentic infrastructure (a local
+SSH client), to run commands on remote machines. Machines are saved by name;
+run commands by name and never handle credentials directly.
 
 ## Why Corv / when to use it
 

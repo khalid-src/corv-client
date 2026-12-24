@@ -1,10 +1,12 @@
 # Corv
 
 <p align="center">
-  <img src="assets/logo.png" alt="Corv" width="520">
+  <img src="assets/corv-banner.jpg" alt="Corv - the execution layer for agentic infrastructure" width="720">
 </p>
 
-**The SSH execution layer for AI agents and humans.** A foundation for AI that manages infrastructure natively. Like MCP but for infrastructure
+**The execution layer for agentic infrastructure.**
+
+Corv enables AI agents to operate remote infrastructure natively, built on top of SSH.
 
 [![CI](https://github.com/khalid-src/corv-client/actions/workflows/ci.yml/badge.svg)](https://github.com/khalid-src/corv-client/actions/workflows/ci.yml)
 [![Release](https://img.shields.io/github/v/release/khalid-src/corv-client)](https://github.com/khalid-src/corv-client/releases)

@@ -1,9 +1,10 @@
 # Corv Architecture
 
-Corv is a local SSH client. It stores connection profiles and credentials on
-the client, keeps authenticated SSH connections warm in a local broker, and
-runs commands through independent SSH channels. Remote execution requires a
-POSIX shell, but no Corv process or package is installed remotely.
+Corv is the execution layer for agentic infrastructure, built on top of SSH.
+Technically it is a local SSH client: it stores connection profiles and
+credentials on the client, keeps authenticated SSH connections warm in a local
+broker, and runs commands through independent SSH channels. Remote execution
+requires a POSIX shell, but no Corv process or package is installed remotely.
 
 ## Package boundaries
 

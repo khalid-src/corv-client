@@ -198,10 +198,11 @@ func openInteractive(d deps, name string, stderr io.Writer) error {
 	return err
 }
 
-// Brand colours for the interactive session banner - the violet (256-colour
-// 99) matches the TUI accent.
+// Brand colours for the interactive session banner. 256-colour 43 is the
+// nearest palette entry to the TUI accent (#19E3B1) and renders on terminals
+// without truecolor support.
 const (
-	cViolet = "\x1b[38;5;99m"
+	cAccent = "\x1b[38;5;43m"
 	cDim    = "\x1b[2m"
 	cReset  = "\x1b[0m"
 )
@@ -212,15 +213,15 @@ func connectBanner(w io.Writer, p profile.Profile) {
 	if !term.IsTerminal(int(os.Stdout.Fd())) {
 		return
 	}
-	fmt.Fprintln(w, cViolet+"corv"+cReset+cDim+" connected to "+cReset+
-		cViolet+p.Name+cReset+"  "+cDim+p.Target+cReset)
+	fmt.Fprintln(w, cAccent+"corv"+cReset+cDim+" connected to "+cReset+
+		cAccent+p.Name+cReset+"  "+cDim+p.Target+cReset)
 }
 
 func disconnectBanner(w io.Writer, p profile.Profile) {
 	if !term.IsTerminal(int(os.Stdout.Fd())) {
 		return
 	}
-	fmt.Fprintln(w, cViolet+"corv"+cReset+cDim+" disconnected from "+p.Name+cReset)
+	fmt.Fprintln(w, cAccent+"corv"+cReset+cDim+" disconnected from "+p.Name+cReset)
 }
 
 // execCommand runs a command through the broker so the connection is reused.
