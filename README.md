@@ -1,12 +1,14 @@
 # Corv
 
 <p align="center">
-  <img src="assets/corv-banner.jpg" alt="Corv - the execution layer for agentic infrastructure" width="720">
+  <img src="assets/corv-banner.png" alt="Corv - the execution layer for agentic infrastructure" width="720">
 </p>
 
 **The execution layer for agentic infrastructure.**
 
 Corv enables AI agents to operate remote infrastructure natively, built on top of SSH.
+
+Website: **[corvlayer.com](https://corvlayer.com/)**
 
 [![CI](https://github.com/khalid-src/corv-client/actions/workflows/ci.yml/badge.svg)](https://github.com/khalid-src/corv-client/actions/workflows/ci.yml)
 [![Release](https://img.shields.io/github/v/release/khalid-src/corv-client)](https://github.com/khalid-src/corv-client/releases)
