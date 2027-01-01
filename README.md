@@ -8,7 +8,7 @@
 
 Corv enables AI agents to operate remote infrastructure natively, built on top of SSH.
 
-Website: **[corvlayer.com](https://corvlayer.com/)**
+**Website & Documentation:** [corvlayer.com](https://corvlayer.com)
 
 [![CI](https://github.com/khalid-src/corv-client/actions/workflows/ci.yml/badge.svg)](https://github.com/khalid-src/corv-client/actions/workflows/ci.yml)
 [![Release](https://img.shields.io/github/v/release/khalid-src/corv-client)](https://github.com/khalid-src/corv-client/releases)
@@ -454,6 +454,10 @@ go test ./...
 The Makefile also provides `make build` and `make build-all` on systems with
 `make`. Corv requires Go 1.26.12 or later. CI and release builds use the latest
 Go 1.26 patch release, so published binaries carry current Go security fixes.
+
+## Learn more
+
+Website and documentation: [corvlayer.com](https://corvlayer.com)
 
 ## License
 
